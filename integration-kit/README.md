@@ -84,11 +84,15 @@ no such claim — that is the case the template below exists for. Keycloak admin
 
 ## Today, and after #88 — the switch is configuration
 
+> **Status:** #88 (T4.0, the OIDC/JWT resolver) is **built**. The default `KIT_MODE=today` is the
+> class-based, credential-less contrast; per-app identity is `KIT_MODE=after-88` (steps below)
+> and is the pattern to copy for a real application.
+
 **Today** Cistern has one resolver, the owner token. The application therefore holds *no*
 credential; the grant is class-based (`foaf:Agent`); and refusal outside the grant is **401**
 ("authenticate and it may work"). This is the default: `KIT_MODE=today`.
 
-**After #88** (T4.0, the OIDC/JWT resolver) the application authenticates to Keycloak as
+**With #88** (T4.0, the OIDC/JWT resolver, now built) the application authenticates to Keycloak as
 itself, Cistern maps the token's `webid` claim to an `Agent`, the grant names that WebID, and
 refusal outside the grant becomes **403** ("do not retry"). Nothing in the kit is rewritten:
 

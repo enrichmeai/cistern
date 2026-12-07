@@ -53,6 +53,10 @@ Roadmap: [docs/BACKLOG.md](docs/BACKLOG.md) · Architecture:
 [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Integrating an application:
 [docs/INTEGRATION.md](docs/INTEGRATION.md)
 
+**Worked example:** [integration-kit/](integration-kit/README.md) stands up Cistern, a real OIDC
+issuer (Keycloak) and a sample application in three commands, and narrates an application being
+refused, granted, allowed and revoked.
+
 ## Quickstart
 
 ### Run it (pull the image)
